@@ -34,7 +34,7 @@ export default function CalendarGrid({
   const headerLabel = useMemo(() => getGridHeaderLabel(mode, year, month), [mode, year, month]);
 
   return (
-    <div className="w-full max-w-4xl mx-auto bg-white rounded-2xl shadow-soft border border-[rgba(203,213,225,0.4)] overflow-hidden">
+    <div className="w-full max-w-4xl mx-auto bg-white rounded-2xl shadow-soft border border-[rgba(203,213,225,0.4)]">
       {/* Calendar Header */}
       <div className="flex items-center justify-between px-4 py-3 border-b border-[rgba(203,213,225,0.3)]">
         <button

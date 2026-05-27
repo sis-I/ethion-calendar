@@ -102,7 +102,7 @@ export default function Home() {
 
       <AppHeader />
 
-      <main className="relative z-10 pb-12">
+      <main className="relative z-10 pb-12 h-[calc(100vh-56px)]">
         <HeroSection year={displayYear} month={displayMonth} day={displayDay} />
 
         <CalendarModeSelector mode={calendarMode} onChange={handleModeChange} />

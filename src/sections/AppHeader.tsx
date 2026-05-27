@@ -14,12 +14,14 @@ export default function AppHeader() {
           EthiOn
         </h1>
       </div>
-      <button
-        className="p-1.5 rounded-lg text-[#94a3b8] hover:text-[#475569] hover:bg-[#f1f5f9] transition-all duration-300"
-        aria-label="Settings"
-      >
-        <Settings size={18} strokeWidth={1.5} />
-      </button>
+      <div className="flex items-center gap-2">
+        <button
+          className="p-1.5 rounded-lg text-[#94a3b8] hover:text-[#475569] hover:bg-[#f1f5f9] transition-all duration-300"
+          aria-label="Settings"
+        >
+          <Settings size={18} strokeWidth={1.5} />
+        </button>
+      </div>
     </header>
   );
 }
